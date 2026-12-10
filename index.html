@@ -391,20 +391,20 @@
     <div class="step-label"><span class="step-num">?</span> <span data-i18n="targetLabel"></span></div>
     <div class="step-sub" data-i18n="targetSub"></div>
     <div class="field-row">
-      <select id="targetGrade">
-        <option value="" data-i18n="targetPlaceholder"></option>
-        <option value="94">A</option>
-        <option value="90">A-</option>
-        <option value="86">B+</option>
-        <option value="80">B</option>
-        <option value="76">B-</option>
-        <option value="70">C+</option>
-        <option value="66">C</option>
-        <option value="60">C-</option>
-        <option value="57">D+</option>
-        <option value="55">D</option>
-        <option value="40">D-</option>
-      </select>
+   <select id="targetGrade">
+  <option value="" data-i18n="targetPlaceholder"></option>
+  <option value="90">A</option>
+  <option value="85">A-</option>
+  <option value="80">B+</option>
+  <option value="75">B</option>
+  <option value="70">B-</option>
+  <option value="65">C+</option>
+  <option value="60">C</option>
+  <option value="58">C-</option>
+  <option value="56">D+</option>
+  <option value="55">D</option>
+  <option value="40">D-</option>
+</select>
     </div>
     <div id="targetResult" class="target-result"></div>
   </div>
@@ -601,15 +601,15 @@ const btnAr = document.getElementById('btnAr');
 const btnEn = document.getElementById('btnEn');
 
 function letterGrade(t){
-  if(t>=94) return 'A';
-  if(t>=90) return 'A-';
-  if(t>=86) return 'B+';
-  if(t>=80) return 'B';
-  if(t>=76) return 'B-';
-  if(t>=70) return 'C+';
-  if(t>=66) return 'C';
-  if(t>=60) return 'C-';
-  if(t>=57) return 'D+';
+  if(t>=90) return 'A';
+  if(t>=85) return 'A-';
+  if(t>=80) return 'B+';
+  if(t>=75) return 'B';
+  if(t>=70) return 'B-';
+  if(t>=65) return 'C+';
+  if(t>=60) return 'C';
+  if(t>=58) return 'C-';
+  if(t>=56) return 'D+';
   if(t>=55) return 'D';
   if(t>=40) return 'D-';
   return 'F';
